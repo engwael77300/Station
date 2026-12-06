@@ -1,0 +1,6 @@
+{
+  "name": "محطة الوقود",
+  "description": "تطبيق متكامل لإدارة محطة الوقود: الورديات وقراءات العدادات، حسابات العملاء الآجلة، المصروفات، والتقارير اليومية PDF مع التوقيع الرقمي QR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
